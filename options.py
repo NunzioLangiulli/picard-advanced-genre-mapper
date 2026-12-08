@@ -14,7 +14,7 @@ class GenreOptions(OptionsPage):
     def __init__(self, parent=None):
         super().__init__(parent=parent)
         layout = QVBoxLayout(self)
-        layout.addWidget(QLabel('Advanced Genre Mapper ' + PLUGIN_INFO['version'] + ' | Author: Borunzio'))
+        layout.addWidget(QLabel('Advanced Genre Mapper ' + PLUGIN_INFO['version'] + ' | Author: NunzioLangiulli'))
         self.automatic = QCheckBox('Automatically normalize after first Lookup and keep current album genres uniform')
         layout.addWidget(self.automatic)
         explanation = QLabel(

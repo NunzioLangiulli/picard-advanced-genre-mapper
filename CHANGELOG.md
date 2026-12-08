@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.13
+
+- Show the author as NunzioLangiulli, the GitHub account name, in the manifest, license, README and options page.
+- Add homepage and issue-tracker links to the manifest; remove completed publication steps from the contributing guide.
+- Genre-processing behavior is unchanged from 1.2.12.
+
 ## 1.2.12
 
 - Align README, plugin description, options help and comparison messages with initial Lookup selection, ongoing current-value uniformity and explicit manual actions.
