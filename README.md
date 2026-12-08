@@ -1,6 +1,6 @@
 # Advanced Genre Mapper
 
-**Version:** 1.2.13 · **Author:** NunzioLangiulli · **Target:** Picard 3.0.2
+**Version:** 1.2.14 · **Author:** Nunzio Langiulli · **Target:** Picard 3.0.2
 
 Normalize genre spelling and review album-level genres without mixing the original data sources.
 
@@ -11,7 +11,7 @@ Normalize genre spelling and review album-level genres without mixing the origin
 ## Install / Update
 
 This folder is a local Git repository. Use Picard's Local repository plugin
-installer to update/reinstall from this folder, select **v1.2.13**, then restart Picard. The automatic checkbox can remain enabled. Existing saved spelling rules are preserved.
+installer to update/reinstall from this folder, select **v1.2.14**, then restart Picard. The automatic checkbox can remain enabled. Existing saved spelling rules are preserved.
 The plugin UUID is unchanged, so this replaces Album Genres - Personal Format
 and retains its saved spelling rules. Keep the .git folder for installation.
 
@@ -168,9 +168,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-MIT License. Copyright (c) 2026 NunzioLangiulli. See [LICENSE](LICENSE).
+MIT License. Copyright (c) 2026 Nunzio Langiulli. See [LICENSE](LICENSE).
 
-Version display: install the v1.2.13 Git tag to show that version reference
+Version display: install the v1.2.14 Git tag to show that version reference
 in Picard. Installing main can show the branch instead. The options page
 also displays the manifest version and author.
 
